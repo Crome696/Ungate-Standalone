@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       cloudflared:
-        specifier: ~0.7.1
-        version: 0.7.3
+        specifier: ~0.9.0
+        version: 0.9.0
       tar:
         specifier: ~7.5.0
         version: 7.5.24
@@ -600,8 +600,8 @@ packages:
   clone-response@1.0.3:
     resolution: {integrity: sha512-ROoL94jJH2dUVML2Y/5PEDNaSHgeOdSDicUyS7izcF63G6sTc/FTjLub4b8Il9S8S0beOfYt0TaA5qvFK+w0wA==}
 
-  cloudflared@0.7.3:
-    resolution: {integrity: sha512-dR4QMS4PbD287QqOV/vAoE1BcQCXphLOVrN9vjNUgkLrPDA5qxn9Dz0VId0P7/Czj4Mxu3hoLgbrVx5OtOWr5Q==}
+  cloudflared@0.9.0:
+    resolution: {integrity: sha512-QcTrK6yur5ZOUbMgCC3ir1hnzoDVHRLnUmOc5ZuOC9ZFAvPeppzT8+gGSdatTWPOT/7koT/kKF0L4q+j8coenQ==}
     hasBin: true
 
   color-convert@2.0.1:
@@ -2287,7 +2287,7 @@ snapshots:
     dependencies:
       mimic-response: 1.0.1
 
-  cloudflared@0.7.3: {}
+  cloudflared@0.9.0: {}
 
   color-convert@2.0.1:
     dependencies:
